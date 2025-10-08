@@ -1,0 +1,14 @@
+/Users/jy/RiderProjects/LEETCODE/LEETCODE/bin/Debug/net9.0/LEETCODE
+/Users/jy/RiderProjects/LEETCODE/LEETCODE/bin/Debug/net9.0/LEETCODE.deps.json
+/Users/jy/RiderProjects/LEETCODE/LEETCODE/bin/Debug/net9.0/LEETCODE.runtimeconfig.json
+/Users/jy/RiderProjects/LEETCODE/LEETCODE/bin/Debug/net9.0/LEETCODE.dll
+/Users/jy/RiderProjects/LEETCODE/LEETCODE/bin/Debug/net9.0/LEETCODE.pdb
+/Users/jy/RiderProjects/LEETCODE/LEETCODE/obj/Debug/net9.0/LEETCODE.GeneratedMSBuildEditorConfig.editorconfig
+/Users/jy/RiderProjects/LEETCODE/LEETCODE/obj/Debug/net9.0/LEETCODE.AssemblyInfoInputs.cache
+/Users/jy/RiderProjects/LEETCODE/LEETCODE/obj/Debug/net9.0/LEETCODE.AssemblyInfo.cs
+/Users/jy/RiderProjects/LEETCODE/LEETCODE/obj/Debug/net9.0/LEETCODE.csproj.CoreCompileInputs.cache
+/Users/jy/RiderProjects/LEETCODE/LEETCODE/obj/Debug/net9.0/LEETCODE.dll
+/Users/jy/RiderProjects/LEETCODE/LEETCODE/obj/Debug/net9.0/refint/LEETCODE.dll
+/Users/jy/RiderProjects/LEETCODE/LEETCODE/obj/Debug/net9.0/LEETCODE.pdb
+/Users/jy/RiderProjects/LEETCODE/LEETCODE/obj/Debug/net9.0/LEETCODE.genruntimeconfig.cache
+/Users/jy/RiderProjects/LEETCODE/LEETCODE/obj/Debug/net9.0/ref/LEETCODE.dll
